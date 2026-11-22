@@ -14,17 +14,22 @@ def login():
             return True
     return False
 def tasks():
-    items = []
     while True:
         print("1 add 2 list 3 quit")
         c = input("choice: ")
         if c == "1":
-            items.append(input("task: "))
+            t = input("task: ")
+            f = open("tasks.txt", "a")
+            f.write(t + "\n")
+            f.close()
         elif c == "2":
-            for i, t in enumerate(items, 1):
-                print(i, t)
+            f = open("tasks.txt", "r")
+            for i, t in enumerate(f.readlines(), 1):
+                print(i, t.strip())
+            f.close()
         elif c == "3":
             break
+
 
 if login():
     print("welcome in")
