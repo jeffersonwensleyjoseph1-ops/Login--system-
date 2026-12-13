@@ -1,2 +1,2 @@
 # login system
-A command line login system in python,password are never stored each user get a random salt,and only the sha256 hash is saved
+Passwords are never stored in plaintext; each user gets a random salt, and the password is hashed with hashlib.scrypt before the username, salt, and hash are saved.
