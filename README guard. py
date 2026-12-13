@@ -1,0 +1,5 @@
+
+Authenticated task manager. Reads user.txt, verifies the password with the same scrypt + per-user salt as login.py, then lets you add tasks or list them (stored in tasks.txt).
+
+Run: `python3 guard.py` (user.txt must exist, created by login.py)
+Known limits: all users share one tasks.txt, no login throttling, tasks.txt must exist before first run
